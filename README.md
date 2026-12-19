@@ -106,6 +106,8 @@
 
 ### Environments
 
+- [@happy-dom/jest-environment](https://github.com/capricorn86/happy-dom/tree/master/packages/%40happy-dom/jest-environment) Jest environment using Happy DOM, a JavaScript implementation of a web browser without its graphical user interface.
+
 - [jest-environment-webdriver](https://github.com/alexeyraspopov/jest-webdriver) custom environment for WebDriver integration.
 - [jest-environment-puppeteer](https://github.com/smooth-code/jest-puppeteer/tree/master/packages/jest-environment-puppeteer) Puppeteer environment for Jest.
 - [jest-doctor](https://github.com/stephan-dum/jest-doctor/tree/main/packages/jest-doctor) Async leak detection and preventions.
